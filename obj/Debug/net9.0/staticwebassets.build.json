@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "uUifeeaF4X5gh4caTYEafn7Yqwg7hBvIuSUbQVHbuXM=",
+  "Source": "MealDbApi",
+  "BasePath": "_content/MealDbApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
